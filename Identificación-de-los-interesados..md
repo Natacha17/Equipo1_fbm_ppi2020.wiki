@@ -12,5 +12,5 @@
 ### Entidades
 * Politécnico Jaime Isaza Cadavid
 * Institución educativa Félix de Bedout Moreno
-<img src="imagenHTML.jpg">
-![Matriz](https://drive.google.com/file/d/1-mkQ5CaH8R1c14968QD1qBEW4p0jM18A/view?usp=sharing)
+
+(https://drive.google.com/file/d/1-mkQ5CaH8R1c14968QD1qBEW4p0jM18A/view?usp=sharing)
