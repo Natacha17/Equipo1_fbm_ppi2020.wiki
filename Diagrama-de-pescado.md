@@ -1,3 +1,3 @@
 # Diagrama de pescado
-![Diagrama de pescado](https://github.com/Psico-felix/Equipo1_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-06-23%20at%2010.29.26%20AM.jpeg)
+![Diagrama de pescado](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Diagrama%20de%20pescado.PNG)
 
