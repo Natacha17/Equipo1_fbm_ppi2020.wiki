@@ -1,2 +1,2 @@
 # Visión del producto
-Es un aplicativo para los estudiantes de la Institución Educativa Félix de Bedout Moreno que les permite comunicar sus problemas personales a un profesional, se llama Psico-Félix y es una página web que les ayudará a los estudiantes a comunicarse con un profesional de la salud mental para la mejoría de su estado emocional y de esta forma el estudiante tendrá mejor desempeño académico, a diferencia de tener asesoría presencia nuestro producto arraigará sobre todo a los estudiantes que por algún motivo no se sienten cómodos o seguros comentando sus problemas en persona.
+![Tablero de Visión del Producto](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Tablero%20de%20Visi%C3%B3n.jpg)
