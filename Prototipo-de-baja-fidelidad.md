@@ -14,7 +14,9 @@
 
 ## Aplicativo en la web
 ![bienvenida web](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/web-b.jpeg)
+
 ![Login en la web](https://github.com/Natacha17/Equipo1_fbm_ppi2020)
+
 ![Menú](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Web-m.jpeg)
 ![Chat](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-07-23%20at%2012.26.13%20PM.jpeg)
 
