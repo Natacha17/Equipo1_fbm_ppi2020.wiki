@@ -21,5 +21,7 @@
 
 
 ## como se ve en la web- Psicólogo
+![bienvenida web](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/web-b.jpeg)
+![LOGIN EN LA WEB](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/116265145_334070864417779_814913148061305026_n.png)
 ![en la web](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Mas%20informacion%20psico.png)
 
