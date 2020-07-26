@@ -23,4 +23,4 @@
 ![LOGIN EN LA WEB](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/116265145_334070864417779_814913148061305026_n.png)
 ![menu](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/menu-psicologo.png)
 ![en la web](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Mas%20informacion%20psico.png)
-
+![mas informacion}](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/mas%20informacion%20web%20psico.png)
