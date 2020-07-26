@@ -19,6 +19,7 @@
 ## Lo que ve el Usuario-Psicólogo 
 ![Bienvenida](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-07-23%20at%2011.46.07%20AM.jpeg)
 ![login](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/LOGIN..png)
+![mas informacion cel](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/mas%20informacion%20psicologo%20web.png)
 
 ## como se ve en la web- Psicólogo
 ![bienvenida web](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/web-b.jpeg)
