@@ -2,6 +2,7 @@
 ## Lo que ve el usuario-Estudiante
 ![Bienvenida](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-07-23%20at%2011.46.07%20AM.jpeg)
 ![login](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/LOGIN..png)
+![mas informacion](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/mas%20informaci%C3%B3n%20usuario%20e.png)
 ## Aplicativo en la web
 ![bienvenida web](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/web-b.jpeg)
 ![LOGIN EN LA WEB](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/116265145_334070864417779_814913148061305026_n.png)
