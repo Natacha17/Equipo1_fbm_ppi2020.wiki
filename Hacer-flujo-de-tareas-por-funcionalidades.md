@@ -1,1 +1,3 @@
-[https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Flujo%20de%20tarea%201%20mejorado%20(1).pdf](flujo)
+# Flujo de tareas
+
+![flujo chat](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/Diagrama%20en%20blanco%20-%20P%C3%A1gina%20nueva.png)
