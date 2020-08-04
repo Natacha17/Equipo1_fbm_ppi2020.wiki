@@ -1,1 +1,2 @@
 ![ooux](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/ooux.jpeg)
+![ooux2](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/ooux2.jpeg)
