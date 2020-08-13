@@ -5,7 +5,6 @@
 
 ### Personas interesadas en el sistema
 * Asesores
-* Psicólogos
 * Estudiantes
 
 
@@ -15,6 +14,6 @@
 
 ![descripción de los interesados ](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/DESCRIPCION_U_1.JPG)
 
-![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/DESCRIPCION_U_2.JPG)
+
 
 ![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/DESCRIPCION_U_3.JPG)
