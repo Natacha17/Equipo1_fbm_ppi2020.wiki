@@ -1,5 +1,5 @@
 # Titulo del proyecto
-Psico-Félix
+## Psico-Félix
 # Integrantes:
 * Dayanna Patricia Martínez Morelo: Programadora, diseñadora.
 * Karen Alexandra Gordon Duque: Programadora, líder.
