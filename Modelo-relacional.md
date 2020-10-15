@@ -1,0 +1,1 @@
+![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/WhatsApp%20Image%202020-10-15%20at%201.23.04%20AM%20(1).jpeg)
