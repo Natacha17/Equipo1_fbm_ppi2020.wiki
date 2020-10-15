@@ -1,6 +1,6 @@
 # Historia de usuarios
 ![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/Captura.PNG)
-![](https://github.com/Natacha17/Equipo1_a de usuarios
+![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/Capturan.PNG)
 ![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/Capturaj.PNG)
 ![Capturajmj](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/Capturajmj.PNG)
 ![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/hu.PNG)
