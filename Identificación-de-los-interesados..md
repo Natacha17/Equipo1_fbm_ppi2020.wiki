@@ -14,4 +14,4 @@
 
 ![descrip psico](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/DESCRIPCION_U_1.JPG)
 ![u2](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/DESCRIPCION_U_2.JPG)
-![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/DESCRIPCION_U_3.JPG)
+![u3](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/DESCRIPCION_U_3.JPG)
