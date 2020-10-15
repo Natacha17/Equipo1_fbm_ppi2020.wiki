@@ -12,7 +12,7 @@
 * Politécnico Jaime Isaza Cadavid
 * Institución educativa Félix de Bedout Moreno
 
-![descripción de los interesados ](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/DESCRIPCION_U_1.JPG)
+![descrip psico](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/DESCRIPCION_U_1.JPG)
 
 
 
