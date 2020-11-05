@@ -1,1 +1,1 @@
-![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/relacionalcambios.PNG)
+![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/relac.PNG)
