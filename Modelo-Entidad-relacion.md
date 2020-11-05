@@ -1,1 +1,1 @@
-![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/entidad.jpeg)
+![](https://github.com/Natacha17/Equipo1_fbm_ppi2020/blob/master/imagen/entidad%20rela.PNG)
